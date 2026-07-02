@@ -1,0 +1,5 @@
+flask
+pdfplumber
+spacy
+google-generativeai
+python-dotenv
