@@ -18,16 +18,16 @@ AI-Resume-Analyzer/
 ## Installation Steps
 
 ```bash
-# 1. Libraries install karo
+# 1. Libraries install 
 pip install -r requirements.txt
 
-# 2. spaCy model download karo
+# 2. spaCy model download 
 python -m spacy download en_core_web_sm
 
-# 3. .env file mein apna Gemini API key daalo
+# 3. .env file Gemini API key 
 # GEMINI_API_KEY=your_key_here
 
-# 4. App run karo
+# 4. App run 
 python app.py
 
 # 5. Browser mein kholo
@@ -37,7 +37,7 @@ python app.py
 ## Gemini API Key
 - https://aistudio.google.com pe jao
 - "Get API Key" click karo
-- .env file mein paste karo
+- .env file 
 
 ## Technologies Used
 - Python + Flask
